@@ -1,0 +1,13 @@
+prefix=c:/Users/Soham/OneDrive/Desktop/work/Numpy/.conda/Library
+exec_prefix=c:/Users/Soham/OneDrive/Desktop/work/Numpy/.conda/Library
+libdir=c:/Users/Soham/OneDrive/Desktop/work/Numpy/.conda/Library/lib
+sharedlibdir=c:/Users/Soham/OneDrive/Desktop/work/Numpy/.conda/Library/lib
+includedir=c:/Users/Soham/OneDrive/Desktop/work/Numpy/.conda/Library/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.2.13
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}
